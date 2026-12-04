@@ -348,6 +348,15 @@ window.BOOKS_BY_COUNTRY = {
         stars: 2,
         cover: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRg1uxCvetvnlrZ4SGPm3McsTRjFM_FXBJXBhFGR-kJjmtCb2fotgk2cOGT&s=10',
         blurb: 'A Chinese woman in London maps love, language, and belonging in fragments.'
+    },
+    ET: {
+        country: 'Ethiopia',
+        title: 'The Bright Fabric of Life',
+        author: 'Mhairi Collie',
+        year: 2024,
+        stars: 3,
+        cover: 'https://m.media-amazon.com/images/I/81o-o468AUL._AC_UF1000,1000_QL80_.jpg',
+        blurb: 'A London surgeon and an Ethiopian woman, bound by childbirth injury, find each other.'
     }
 };
 
