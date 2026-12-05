@@ -357,6 +357,15 @@ window.BOOKS_BY_COUNTRY = {
         stars: 3,
         cover: 'https://m.media-amazon.com/images/I/81o-o468AUL._AC_UF1000,1000_QL80_.jpg',
         blurb: 'A London surgeon and an Ethiopian woman, bound by childbirth injury, find each other.'
+    },
+    CD: {
+        country: 'Democratic Republic of the Congo',
+        title: "The Villain's Dance",
+        author: 'Fiston Mwanza Mujila',
+        year: 2020,
+        stars: 3,
+        cover: 'https://store.deepvellum.org/cdn/shop/files/Villains_Dance.Front_cover_NBA.RGB_900x.jpg?v=1728501514',
+        blurb: 'Street kids, diamond hunters, and dancers swirl through Zaire as Mobutu’s rule collapses.'
     }
 };
 
