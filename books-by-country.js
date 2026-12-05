@@ -366,6 +366,15 @@ window.BOOKS_BY_COUNTRY = {
         stars: 3,
         cover: 'https://store.deepvellum.org/cdn/shop/files/Villains_Dance.Front_cover_NBA.RGB_900x.jpg?v=1728501514',
         blurb: 'Street kids, diamond hunters, and dancers swirl through Zaire as Mobutu’s rule collapses.'
+    },
+    OM: {
+        country: 'Oman',
+        title: 'Bitter Orange Tree',
+        author: 'Jokha Alharthi',
+        year: 2016,
+        stars: 2,
+        cover: 'https://m.media-amazon.com/images/I/81WPsQ3NRPL._AC_UF1000,1000_QL80_.jpg',
+        blurb: 'An Omani student in Britain turns over memory, inheritance, and the women who shaped her.'
     }
 };
 
